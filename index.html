@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Gota al Rescate</title>
+    <link rel="stylesheet" href="estilos.css">
+  </head>
+  <body>
+    <main>
+      <h1>💧 Gota al Rescate</h1>
+
+      <section id="menu">
+        <p>Recoge agua limpia y evita la basura.</p>
+        <button id="inicio">Jugar</button>
+      </section>
+
+      <section id="juego" hidden>
+        <header>
+          <span>Puntos: <b id="pts">0</b></span>
+          <span>Agua: <b id="agua">0</b>%</span>
+          <span>Contaminación: <b id="cont">0</b></span>
+          <span>Tiempo: <b id="tiempo">60</b>s</span>
+        </header>
+
+        <div id="campo">
+          <div id="jugador"><img src="cubeta.png" alt="Cubeta"></div>
+        </div>
+
+        <p>Muévete con ← →, A/D o desliza el dedo.</p>
+      </section>
+
+      <section id="fin" hidden>
+        <h2 id="mensaje"></h2>
+        <p id="resumen"></p>
+        <button id="otra">Volver a jugar</button>
+      </section>
+    </main>
+
+    <script src="juego.js"></script>
+  </body>
+</html>
